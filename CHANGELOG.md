@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.21](https://github.com/oscarmarina/eslint-config/compare/v0.1.20...v0.1.21) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump eslint-plugin-import-x from 4.18.1 to 4.19.0 ([106fd00](https://github.com/oscarmarina/eslint-config/commit/106fd001b2c3f9ac4cddd63fd32b83e049f0f777))
+* **deps:** bump eslint-plugin-lit from 2.3.1 to 2.4.0 ([0a50567](https://github.com/oscarmarina/eslint-config/commit/0a50567262601c04249111152f19e441fabc5508))
+* **deps:** bump eslint-plugin-wc from 3.1.0 to 3.1.1 ([e85237c](https://github.com/oscarmarina/eslint-config/commit/e85237c56d8c098722d8e4c6bd1aceb913f349de))
+* **deps:** bump globals from 17.14.0 to 17.15.0 ([e4205f5](https://github.com/oscarmarina/eslint-config/commit/e4205f5ae86c88be658ef09fb3ee4bc204e8eaa6))
+
 ## [0.1.20](https://github.com/oscarmarina/eslint-config/compare/v0.1.19...v0.1.20) (2026-12-03)
 
 
