@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.22](https://github.com/oscarmarina/eslint-config/compare/v0.1.21...v0.1.22) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** bump @html-eslint/eslint-plugin from 0.69.0 to 0.70.0 ([fc05957](https://github.com/oscarmarina/eslint-config/commit/fc05957a1c03f6553f679bed4b38ac3f1cc1ae60))
+* **deps:** bump @html-eslint/parser from 0.69.0 to 0.70.0 ([d2cdf82](https://github.com/oscarmarina/eslint-config/commit/d2cdf8223677f08d86a9a36cc40145d6ef6e84a7))
+* **deps:** bump eslint-plugin-import-x from 4.19.0 to 4.20.1 ([7406b8c](https://github.com/oscarmarina/eslint-config/commit/7406b8cd26a6af3b2a8f7ac6b6c08bdeb8f5ece7))
+* **deps:** bump typescript-eslint from 8.74.0 to 8.75.0 ([b1c9cad](https://github.com/oscarmarina/eslint-config/commit/b1c9cadcf7a8cb0608e990a961617c052a462623))
+
+
+### Miscellaneous
+
+* **deps-dev:** bump eslint from 10.16.0 to 10.17.0 ([f3348ad](https://github.com/oscarmarina/eslint-config/commit/f3348adeda02a96c1465028c125aa80ddafc3005))
+
 ## [0.1.21](https://github.com/oscarmarina/eslint-config/compare/v0.1.20...v0.1.21) (2026-12-11)
 
 
