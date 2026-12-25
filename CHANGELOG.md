@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.23](https://github.com/oscarmarina/eslint-config/compare/v0.1.22...v0.1.23) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** bump eslint-config-prettier from 10.1.9 to 10.2.0 ([69acabd](https://github.com/oscarmarina/eslint-config/commit/69acabd34cfd64cefc222ef81852c76b3e10983a))
+* **deps:** bump eslint-plugin-import-x from 4.20.1 to 4.20.4 ([0b4693d](https://github.com/oscarmarina/eslint-config/commit/0b4693d94b40879d019518fefcb2cdac52e4838d))
+* **deps:** bump globals from 17.14.0 to 17.15.0 ([3231114](https://github.com/oscarmarina/eslint-config/commit/323111457f8c9cb4b6e027767de0ea84fedbf006))
+* **deps:** bump typescript-eslint from 8.75.0 to 8.76.0 ([d08f4c3](https://github.com/oscarmarina/eslint-config/commit/d08f4c3ca22c9a0e0edb10395948d43cb4b07574))
+
 ## [0.1.22](https://github.com/oscarmarina/eslint-config/compare/v0.1.21...v0.1.22) (2026-12-18)
 
 
