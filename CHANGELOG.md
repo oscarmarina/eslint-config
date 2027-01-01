@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.24](https://github.com/oscarmarina/eslint-config/compare/v0.1.23...v0.1.24) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** bump globals from 17.15.0 to 17.15.1 ([9f8ab9d](https://github.com/oscarmarina/eslint-config/commit/9f8ab9dce80fea039d3683c3d57bb6b68946d6a8))
+* **deps:** bump typescript-eslint from 8.76.0 to 8.77.0 ([d1b9d33](https://github.com/oscarmarina/eslint-config/commit/d1b9d33108d24c9e8493756e5356bc2e0664cee1))
+
 ## [0.1.23](https://github.com/oscarmarina/eslint-config/compare/v0.1.22...v0.1.23) (2026-12-25)
 
 
